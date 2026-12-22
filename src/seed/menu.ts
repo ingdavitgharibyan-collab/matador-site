@@ -198,13 +198,8 @@ export const settings = {
   hours: Array.from({ length: 7 }, () => ({ open: '10:00', close: '00:00', closed: false })),
   deliveryFee: 500,
   freeDeliveryFrom: 10000,
-  partners: [
-    // SAMPLE store pages: replace with Matador's real listing on each service
-    { name: 'Yandex Eats', url: 'https://eda.yandex.am/r/matador' },
-    { name: 'Wolt', url: 'https://wolt.com/hy/arm/yerevan/restaurant/matador' },
-    { name: 'Glovo', url: 'https://glovoapp.com/am/en/yerevan/matador' },
-    { name: 'Menu.am', url: 'https://www.menu.am/en/yerevan/delivery/restaurant/matador' },
-  ],
+  // Առաքման հարթակների հղումները դնել միայն իրական էջեր ունենալուց հետո (admin-ից)
+  partners: [] as { name: string; url: string }[],
   paymentMethods: ['cash', 'card_courier'] as ('cash' | 'card_courier')[],
   lastOrderMinutes: 30,
 }

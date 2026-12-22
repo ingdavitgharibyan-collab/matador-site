@@ -28,14 +28,15 @@ export function jsonLd(lang: Locale, menu: MenuCategory[], s: SiteSettings, t: D
     image: `${base}/brand/logo.webp`,
     logo: `${base}/brand/bull.webp`,
     telephone: s.phone,
-    servesCuisine: ['Fast food', 'Shawarma', 'Kebab', 'Barbecue', 'Burgers'],
+    servesCuisine: ['Fast food', 'Shawarma', 'Kebab', 'Barbecue', 'Burgers', 'Sandwiches', 'Armenian'],
     priceRange: '֏֏',
     currenciesAccepted: 'AMD',
     paymentAccepted: s.paymentMethods.map((m) => PAY_EN[m] ?? m).join(', '),
     address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: 'Ashtarak', addressRegion: 'Aragatsotn', addressCountry: 'AM' },
     geo: { '@type': 'GeoCoordinates', latitude: s.lat, longitude: s.lng },
     hasMap: s.googleMapsUrl || `https://www.google.com/maps?q=${s.lat},${s.lng}`,
-    areaServed: s.zones.map((z) => ({ '@type': 'Place', name: z.name })),
+    // Գոտու անունը կարող է մի քանի գյուղ պարունակել ստորակետով, ամեն գյուղը՝ առանձին Place
+    areaServed: s.zones.flatMap((z) => z.name.split(/[,،]\s*/).filter(Boolean)).map((name) => ({ '@type': 'Place', name })),
     openingHoursSpecification: s.hours
       .map((h, i) => (h.closed ? null : { '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS[i], opens: h.open, closes: h.close }))
       .filter(Boolean),

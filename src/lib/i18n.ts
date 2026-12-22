@@ -8,14 +8,14 @@ export const localeLong: Record<Locale, string> = { hy: 'Հայերեն', ru: '�
 
 const hy = {
   meta: {
-    title: 'Մատադոր — ֆասթ ֆուդ Աշտարակում՝ շաուրմա, քյաբաբ, BBQ, բուրգերներ',
+    title: 'Մատադոր Աշտարակ՝ շաուրմա, հնդկահավի և Angus քյաբաբ, բուրգերներ, խորոված',
     description:
-      'Մատադորի մենյուն՝ շաուրմա, քյաբաբ, BBQ և բուրգերներ՝ հավի, խոզի, գառան, հնդկահավի և Angus տավարի մսով։ Պատվիրեք WhatsApp-ով, Telegram-ով կամ զանգով։',
+      'Մատադորը Աշտարակ քաղաքում (Արագածոտն)՝ հավ, հնդկահավ, խոզ, տավար, Angus և գառ։ Հնդկահավի և Angus քյաբաբ, Angus և հավի բուրգերներ, սենդվիչներ, շաուրմա, խորոված։ Հարմար սրահ, առաքում մոտակա գյուղեր։',
   },
   nav: { menu: 'Մենյու', house: 'Մեր մասին', visit: 'Հասցե', order: 'Տոմս', skip: 'Անցնել բովանդակությանը', lang: 'Լեզու' },
   hero: {
-    title: 'Մատադոր՝ շաուրմա, քյաբաբ, բուրգեր',
-    lead: 'Թարմ միս, ածուխ և շամփուր։ Ընտրեք մենյուից, լրացրեք տոմսը և ուղարկեք WhatsApp-ով, Telegram-ով կամ զանգով։',
+    title: 'Մատադոր՝ վեց տեսակ միս, մեկ խոհանոց',
+    lead: 'Հավ, հնդկահավ, խոզ, տավար, Angus և գառ՝ ածուխի, շամփուրի և գրիլի վրա։ Նստեք հարմար սրահում, վերցրեք հետներդ կամ պատվիրեք առաքում WhatsApp-ով, Telegram-ով կամ զանգով։',
     cta: 'Բացել մենյուն',
     call: 'Զանգել',
   },
@@ -136,6 +136,8 @@ const hy = {
     body: [
       'Շամփուրը շաուրմայի համար է, ածուխը՝ քյաբաբի և BBQ-ի, իսկ գրիլը՝ բուրգերների։',
       'Արագ սնունդ՝ առանց փոխզիջումների․ թարմ, ոչ սառեցված միս, առանց համի ուժեղացուցիչների, և ամեն ուտեստ՝ պատվերից հետո։',
+      'Հնդկահավի և Angus քյաբաբը, Angus և հավի բուրգերները, Երևանի լավագույն վայրերի մակարդակի սենդվիչները Աշտարակում առաջին անգամ են։',
+      'Սրահը հանգիստ է՝ հարմար, ամուր աթոռներով, ոչ թե բիստրոյի պլաստիկ կահույքով։ Մեծ խոհանոցը առանձին է, ու սրահում ուտելիքի հոտ չկա, այնպես որ դուրս եք գալիս առանց հագուստի վրա մնացած հոտի։',
     ],
     alt: 'Մատադորը կարմիր մուլետայով, ոսկե ասեղնագործությամբ զգեստով',
   },
@@ -184,13 +186,13 @@ export type Dict = typeof hy
 
 const ru: Dict = {
   meta: {
-    title: 'Матадор — фастфуд в Аштараке: шаурма, кебаб, BBQ, бургеры',
-    description: 'Меню Матадора: шаурма, кебаб, BBQ и бургеры из курицы, свинины, баранины, индейки и говядины Angus. Заказ через WhatsApp, Telegram или по телефону.',
+    title: 'Матадор, Аштарак (Армения): шаурма, кебаб из индейки и Angus, бургеры, хоровац',
+    description: 'Матадор в Аштараке, Арагацотн, Армения: курица, индейка, свинина, говядина, Angus и баранина. Кебаб из индейки и Angus, бургеры Angus и с курицей, сэндвичи, шаурма, хоровац. Уютный зал, доставка по соседним сёлам.',
   },
   nav: { menu: 'Меню', house: 'О нас', visit: 'Адрес', order: 'Билет', skip: 'Перейти к содержимому', lang: 'Язык' },
   hero: {
-    title: 'Матадор: шаурма, кебаб, бургеры',
-    lead: 'Свежее мясо, угли и вертел. Выберите блюда, заполните билет и отправьте заказ в WhatsApp, Telegram или позвоните.',
+    title: 'Матадор: шесть видов мяса, одна кухня',
+    lead: 'Курица, индейка, свинина, говядина, Angus и баранина: на углях, на вертеле и на гриле. Садитесь в уютном зале, берите с собой или заказывайте доставку в WhatsApp, Telegram или по телефону.',
     cta: 'Открыть меню',
     call: 'Позвонить',
   },
@@ -311,6 +313,8 @@ const ru: Dict = {
     body: [
       'Вертел — для шаурмы, угли — для кебаба и BBQ, гриль — для бургеров.',
       'Быстрая еда без компромиссов: свежее, не замороженное мясо, без усилителей вкуса, и каждое блюдо — после заказа.',
+      'Кебаб из индейки и Angus, бургеры Angus и с курицей, сэндвичи уровня лучших мест Еревана — в Аштараке впервые.',
+      'Зал спокойный, с удобными, крепкими стульями, а не пластиковой мебелью бистро. Большая кухня отделена от зала, поэтому в зале нет запаха еды и одежда после нас не пахнет.',
     ],
     alt: 'Матадор с красной мулетой в костюме с золотой вышивкой',
   },
@@ -357,13 +361,13 @@ const ru: Dict = {
 
 const en: Dict = {
   meta: {
-    title: 'Matador — fast food in Ashtarak: shawarma, kebab, BBQ, burgers',
-    description: "Matador's menu: shawarma, kebab, BBQ and burgers with chicken, pork, lamb, turkey and Angus beef. Order by WhatsApp, Telegram or phone.",
+    title: 'Matador, Ashtarak (Armenia): shawarma, turkey and Angus kebab, burgers, khorovats',
+    description: 'Matador in Ashtarak, Aragatsotn, Armenia: chicken, turkey, pork, beef, Angus and lamb. Turkey and Angus kebab, Angus and chicken burgers, sandwiches, shawarma and khorovats. A comfortable dining room and delivery to nearby villages.',
   },
   nav: { menu: 'Menu', house: 'About', visit: 'Find us', order: 'Ticket', skip: 'Skip to content', lang: 'Language' },
   hero: {
-    title: 'Matador: shawarma, kebab, burgers',
-    lead: 'Fresh meat, charcoal and the spit. Pick from the menu, fill in your ticket and send it by WhatsApp, Telegram or phone.',
+    title: 'Matador: six meats, one kitchen',
+    lead: 'Chicken, turkey, pork, beef, Angus and lamb, over charcoal, on the spit and on the grill. Sit down in a comfortable dining room, take it away, or order delivery by WhatsApp, Telegram or phone.',
     cta: 'Open the menu',
     call: 'Call us',
   },
@@ -484,6 +488,8 @@ const en: Dict = {
     body: [
       'The spit is for shawarma, the charcoal for kebab and BBQ, and the grill for burgers.',
       'Fast food without compromise: fresh, never frozen meat, no flavour enhancers, and every dish cooked after you order it.',
+      'Turkey and Angus kebab, Angus and chicken burgers, and sandwiches on a par with the best places in Yerevan, for the first time in Ashtarak.',
+      'The dining room is calm, with comfortable, solid chairs rather than plastic bistro furniture. The large kitchen is separate from the hall, so the room has no food smell and your clothes leave without it.',
     ],
     alt: 'The matador with a red muleta, in a suit embroidered with gold',
   },
